@@ -1,0 +1,20 @@
+s
+************** Import  Started **************
+The file metadata.xml is being processed by MetadataXMLPlugin.
+The file /home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395244/Can Skillet Guess Their Own Songs_ Song Battle.html is being processed by HTMLPlugin.
+The file Skillet - Comatose [HQ].mp3 is being processed by MP3Plugin.
+The file Skillet - Whispers In The Dark (Official Video).mp3 is being processed by MP3Plugin.
+The file /home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395246/Skillet - Whispers In The Dark %28Official Video%29.html is being processed by HTMLPlugin.
+The file Skillet-2025-09-21.png is being processed by ImagePlugin.
+The file Skillet-promo-2013.jpg is being processed by ImagePlugin.
+The file team_photo.jpg is being processed by ImagePlugin.
+************** Import Finished **************
+7 documents were considered for processing:
+    7 documents were processed and included in the collection.
+
+************** Build  Started **************
+Creating an index based on text;dc.Title,ex.dc.Title,Title;Source;...
+Creating an index based on text;dc.Title,ex.dc.Title,Title;Source;...
+Creating information database...
+Creating auxiliary files and tidying up...
+************** Build Finished **************

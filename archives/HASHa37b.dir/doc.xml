@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE Archive SYSTEM "https://greenstone.org/dtd/Archive/1.0/Archive.dtd">
+<Archive>
+<Section>
+  <Description>
+    <Metadata name="gsdldoctype">indexed_doc</Metadata>
+    <Metadata name="SourceDirectory">/home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395246</Metadata>
+    <Metadata name="Language">uk</Metadata>
+    <Metadata name="Encoding">dos_866</Metadata>
+    <Metadata name="FileFormat">HTML</Metadata>
+    <Metadata name="URL">http://home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395246/Skillet - Whispers In The Dark %2528Official Video%2529.html</Metadata>
+    <Metadata name="UTF8URL">http://home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395246/Skillet - Whispers In The Dark %28Official Video%29.html</Metadata>
+    <Metadata name="Title">Skillet - Whispers In The Dark %28Official Video%29</Metadata>
+    <Metadata name="gsdlsourcefilename">import/Skillet - Whispers In The Dark %28Official Video%29.mp4</Metadata>
+    <Metadata name="gsdlsourcefilerenamemethod">url</Metadata>
+    <Metadata name="gsdlconvertedfilename">tmp/1777395246/Skillet - Whispers In The Dark %28Official Video%29.html</Metadata>
+    <Metadata name="OrigSource">Skillet - Whispers In The Dark %28Official Video%29.html</Metadata>
+    <Metadata name="Source">Skillet - Whispers In The Dark (Official Video).mp4</Metadata>
+    <Metadata name="SourceFile">Skillet - Whispers In The Dark %2528Official Video%2529.mp4</Metadata>
+    <Metadata name="Plugin">UnknownConverterPlugin</Metadata>
+    <Metadata name="FileSize">6824134</Metadata>
+    <Metadata name="SourceDirectory">.</Metadata>
+    <Metadata name="FilenameRoot">Skillet - Whispers In The Dark (Official Video)</Metadata>
+    <Metadata name="FileFormat">Video</Metadata>
+    <Metadata name="MimeType">video/mp4</Metadata>
+    <Metadata name="unknown_file">Skillet - Whispers In The Dark (Official Video).mp4</Metadata>
+    <Metadata name="srclink_file">Skillet - Whispers In The Dark %2528Official Video%2529.mp4</Metadata>
+    <Metadata name="srclinkFile">Skillet - Whispers In The Dark %2528Official Video%2529.mp4</Metadata>
+    <Metadata name="srcicon">_icondocx_</Metadata>
+    <Metadata name="dc.Title">Whispers in the dark video</Metadata>
+    <Metadata name="Identifier">HASHa37b450fe994d929b873e7</Metadata>
+    <Metadata name="lastmodified">1777389292</Metadata>
+    <Metadata name="lastmodifieddate">20260428</Metadata>
+    <Metadata name="oailastmodified">1777395248</Metadata>
+    <Metadata name="oailastmodifieddate">20260428</Metadata>
+    <Metadata name="assocfilepath">HASHa37b.dir</Metadata>
+    <Metadata name="gsdlassocfile">Skillet - Whispers In The Dark %28Official Video%29.mp4:video/mp4:</Metadata>
+  </Description>
+  <Content>
+&lt;p&gt;Lavf60.16.100&lt;/p&gt;
+
+
+</Content>
+</Section>
+</Archive>

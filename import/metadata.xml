@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE DirectoryMetadata SYSTEM "http://greenstone.org/dtd/DirectoryMetadata/1.0/DirectoryMetadata.dtd">
+<DirectoryMetadata>
+	<FileSet>
+		<FileName>Can Skillet Guess Their Own Songs_ Song Battle\.mp4</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Can Skillet Guess Their Own Songs_ Song Battle</Metadata>
+		</Description>
+	</FileSet>
+	<FileSet>
+		<FileName>Skillet - Whispers In The Dark \(Official Video\)\.mp3</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Whispers in the dark</Metadata>
+		</Description>
+	</FileSet>
+	<FileSet>
+		<FileName>Skillet - Comatose \[HQ\]\.mp3</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Comatose</Metadata>
+		</Description>
+	</FileSet>
+	<FileSet>
+		<FileName>Skillet - Whispers In The Dark \(Official Video\)\.mp4</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Whispers in the dark video</Metadata>
+		</Description>
+	</FileSet>
+	<FileSet>
+		<FileName>Skillet-2025-09-21\.png</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Skillet 2025</Metadata>
+		</Description>
+	</FileSet>
+	<FileSet>
+		<FileName>Skillet-promo-2013\.jpg</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Skillet 2013</Metadata>
+		</Description>
+	</FileSet>
+	<FileSet>
+		<FileName>team_photo\.jpg</FileName>
+		<Description>
+			<Metadata mode="accumulate" name="dc.Title">Skillet team photo</Metadata>
+		</Description>
+	</FileSet>
+</DirectoryMetadata>

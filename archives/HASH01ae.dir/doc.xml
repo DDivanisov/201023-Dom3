@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE Archive SYSTEM "https://greenstone.org/dtd/Archive/1.0/Archive.dtd">
+<Archive>
+<Section>
+  <Description>
+    <Metadata name="gsdlsourcefilename">import/Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="gsdlsourcefilerenamemethod">url</Metadata>
+    <Metadata name="gsdldoctype">indexed_doc</Metadata>
+    <Metadata name="Plugin">ImagePlugin</Metadata>
+    <Metadata name="SourceDirectory">.</Metadata>
+    <Metadata name="Image">Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="OrigSource">Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="Source">Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="SourceFile">Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="FileFormat">jpeg</Metadata>
+    <Metadata name="FileSize">85969</Metadata>
+    <Metadata name="ImageType">JPEG</Metadata>
+    <Metadata name="ImageWidth">960</Metadata>
+    <Metadata name="ImageHeight">640</Metadata>
+    <Metadata name="ImageSize">85969B</Metadata>
+    <Metadata name="srclink_file">Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="srclinkFile">Skillet-promo-2013.jpg</Metadata>
+    <Metadata name="srcicon">&lt;img src=&quot;_httpprefix_/collect/[collection]/index/assoc/[assocfilepath]/[srclinkFile]&quot; width=&quot;[ImageWidth]&quot; height=&quot;[ImageHeight]&quot;&gt;</Metadata>
+    <Metadata name="ThumbType">gif</Metadata>
+    <Metadata name="Thumb">Skillet-promo-2013_thumb.gif</Metadata>
+    <Metadata name="thumbicon">&lt;img src=&quot;_httpprefix_/collect/[collection]/index/assoc/[assocfilepath]/[Thumb]&quot; alt=&quot;[Thumb]&quot; width=&quot;[ThumbWidth]&quot; height=&quot;[ThumbHeight]&quot;&gt;</Metadata>
+    <Metadata name="ThumbWidth">100</Metadata>
+    <Metadata name="ThumbHeight">67</Metadata>
+    <Metadata name="ScreenType">jpeg</Metadata>
+    <Metadata name="Screen">Skillet-promo-2013_screen.jpeg</Metadata>
+    <Metadata name="screenicon">&lt;img src=&quot;_httpprefix_/collect/[collection]/index/assoc/[assocfilepath]/[Screen]&quot; width=[ScreenWidth] height=[ScreenHeight]&gt;</Metadata>
+    <Metadata name="ScreenWidth">500</Metadata>
+    <Metadata name="ScreenHeight">333</Metadata>
+    <Metadata name="NoText">1</Metadata>
+    <Metadata name="dc.Title">Skillet 2013</Metadata>
+    <Metadata name="Title">Skillet-promo-2013</Metadata>
+    <Metadata name="Identifier">HASH01ae4699f52f520d69f0e483</Metadata>
+    <Metadata name="lastmodified">1777389222</Metadata>
+    <Metadata name="lastmodifieddate">20260428</Metadata>
+    <Metadata name="oailastmodified">1777395250</Metadata>
+    <Metadata name="oailastmodifieddate">20260428</Metadata>
+    <Metadata name="assocfilepath">HASH01ae.dir</Metadata>
+    <Metadata name="gsdlassocfile">Skillet-promo-2013.jpg:image/jpeg:</Metadata>
+    <Metadata name="gsdlassocfile">Skillet-promo-2013_thumb.gif:image/gif:</Metadata>
+    <Metadata name="gsdlassocfile">Skillet-promo-2013_screen.jpeg:image/jpeg:</Metadata>
+  </Description>
+  <Content>This document has no text.</Content>
+</Section>
+</Archive>

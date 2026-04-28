@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE Archive SYSTEM "https://greenstone.org/dtd/Archive/1.0/Archive.dtd">
+<Archive>
+<Section>
+  <Description>
+    <Metadata name="gsdlsourcefilename">import/U2tpbGxldCAtIENvbWF0b3NlIFtIUV0=.mp3</Metadata>
+    <Metadata name="gsdlsourcefilerenamemethod">base64</Metadata>
+    <Metadata name="gsdldoctype">indexed_doc</Metadata>
+    <Metadata name="Plugin">MP3Plugin</Metadata>
+    <Metadata name="FileSize">5534829</Metadata>
+    <Metadata name="SourceDirectory">.</Metadata>
+    <Metadata name="Source">Skillet - Comatose [HQ].mp3</Metadata>
+    <Metadata name="SourceFile">U2tpbGxldCAtIENvbWF0b3NlIFtIUV0=.mp3</Metadata>
+    <Metadata name="mp3">Skillet - Comatose [HQ]</Metadata>
+    <Metadata name="srcurl">U2tpbGxldCAtIENvbWF0b3NlIFtIUV0=.mp3</Metadata>
+    <Metadata name="FileFormat">MP3</Metadata>
+    <Metadata name="srcicon">_iconmp3_</Metadata>
+    <Metadata name="srclink_file">U2tpbGxldCAtIENvbWF0b3NlIFtIUV0=.mp3</Metadata>
+    <Metadata name="srclinkFile">U2tpbGxldCAtIENvbWF0b3NlIFtIUV0=.mp3</Metadata>
+    <Metadata name="NoText">1</Metadata>
+    <Metadata name="dc.Title">Comatose</Metadata>
+    <Metadata name="Title">Skillet - Comatose [HQ]</Metadata>
+    <Metadata name="Identifier">HASHc24f54f3a6f84aa2ecbe49</Metadata>
+    <Metadata name="lastmodified">1777389272</Metadata>
+    <Metadata name="lastmodifieddate">20260428</Metadata>
+    <Metadata name="oailastmodified">1777395246</Metadata>
+    <Metadata name="oailastmodifieddate">20260428</Metadata>
+    <Metadata name="assocfilepath">HASHc24f.dir</Metadata>
+    <Metadata name="gsdlassocfile">U2tpbGxldCAtIENvbWF0b3NlIFtIUV0=.mp3:audio/mp3:</Metadata>
+  </Description>
+  <Content>This document has no text.</Content>
+</Section>
+</Archive>

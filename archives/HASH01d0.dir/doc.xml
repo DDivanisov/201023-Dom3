@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE Archive SYSTEM "https://greenstone.org/dtd/Archive/1.0/Archive.dtd">
+<Archive>
+<Section>
+  <Description>
+    <Metadata name="gsdldoctype">indexed_doc</Metadata>
+    <Metadata name="SourceDirectory">/home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395244</Metadata>
+    <Metadata name="Language">uk</Metadata>
+    <Metadata name="Encoding">dos_866</Metadata>
+    <Metadata name="FileFormat">HTML</Metadata>
+    <Metadata name="URL">http://home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395244/Can Skillet Guess Their Own Songs_ Song Battle.html</Metadata>
+    <Metadata name="UTF8URL">http://home/darko/Greenstone3/web/sites/localsite/collect/dom3/tmp/1777395244/Can Skillet Guess Their Own Songs_ Song Battle.html</Metadata>
+    <Metadata name="Title">Can Skillet Guess Their Own Songs  Song Battle</Metadata>
+    <Metadata name="gsdlsourcefilename">import/Can Skillet Guess Their Own Songs_ Song Battle.mp4</Metadata>
+    <Metadata name="gsdlsourcefilerenamemethod">url</Metadata>
+    <Metadata name="gsdlconvertedfilename">tmp/1777395244/Can Skillet Guess Their Own Songs_ Song Battle.html</Metadata>
+    <Metadata name="OrigSource">Can Skillet Guess Their Own Songs_ Song Battle.html</Metadata>
+    <Metadata name="Source">Can Skillet Guess Their Own Songs_ Song Battle.mp4</Metadata>
+    <Metadata name="SourceFile">Can Skillet Guess Their Own Songs_ Song Battle.mp4</Metadata>
+    <Metadata name="Plugin">UnknownConverterPlugin</Metadata>
+    <Metadata name="FileSize">22398958</Metadata>
+    <Metadata name="SourceDirectory">.</Metadata>
+    <Metadata name="FilenameRoot">Can Skillet Guess Their Own Songs_ Song Battle</Metadata>
+    <Metadata name="FileFormat">Video</Metadata>
+    <Metadata name="MimeType">video/mp4</Metadata>
+    <Metadata name="unknown_file">Can Skillet Guess Their Own Songs_ Song Battle.mp4</Metadata>
+    <Metadata name="srclink_file">Can Skillet Guess Their Own Songs_ Song Battle.mp4</Metadata>
+    <Metadata name="srclinkFile">Can Skillet Guess Their Own Songs_ Song Battle.mp4</Metadata>
+    <Metadata name="srcicon">_icondocx_</Metadata>
+    <Metadata name="dc.Title">Can Skillet Guess Their Own Songs_ Song Battle</Metadata>
+    <Metadata name="Identifier">HASH01d03d807ac9ab3896fe5ec3</Metadata>
+    <Metadata name="lastmodified">1777389235</Metadata>
+    <Metadata name="lastmodifieddate">20260428</Metadata>
+    <Metadata name="oailastmodified">1777395246</Metadata>
+    <Metadata name="oailastmodifieddate">20260428</Metadata>
+    <Metadata name="assocfilepath">HASH01d0.dir</Metadata>
+    <Metadata name="gsdlassocfile">Can Skillet Guess Their Own Songs_ Song Battle.mp4:video/mp4:</Metadata>
+  </Description>
+  <Content>
+&lt;p&gt;Lavf60.16.100&lt;/p&gt;
+
+
+</Content>
+</Section>
+</Archive>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE Archive SYSTEM "https://greenstone.org/dtd/Archive/1.0/Archive.dtd">
+<Archive>
+<Section>
+  <Description>
+    <Metadata name="gsdlsourcefilename">import/U2tpbGxldCAtIFdoaXNwZXJzIEluIFRoZSBEYXJrIChPZmZpY2lhbCBWaWRlbyk=.mp3</Metadata>
+    <Metadata name="gsdlsourcefilerenamemethod">base64</Metadata>
+    <Metadata name="gsdldoctype">indexed_doc</Metadata>
+    <Metadata name="Plugin">MP3Plugin</Metadata>
+    <Metadata name="FileSize">4870197</Metadata>
+    <Metadata name="SourceDirectory">.</Metadata>
+    <Metadata name="Source">Skillet - Whispers In The Dark (Official Video).mp3</Metadata>
+    <Metadata name="SourceFile">U2tpbGxldCAtIFdoaXNwZXJzIEluIFRoZSBEYXJrIChPZmZpY2lhbCBWaWRlbyk=.mp3</Metadata>
+    <Metadata name="mp3">Skillet - Whispers In The Dark (Official Video)</Metadata>
+    <Metadata name="srcurl">U2tpbGxldCAtIFdoaXNwZXJzIEluIFRoZSBEYXJrIChPZmZpY2lhbCBWaWRlbyk=.mp3</Metadata>
+    <Metadata name="FileFormat">MP3</Metadata>
+    <Metadata name="srcicon">_iconmp3_</Metadata>
+    <Metadata name="srclink_file">U2tpbGxldCAtIFdoaXNwZXJzIEluIFRoZSBEYXJrIChPZmZpY2lhbCBWaWRlbyk=.mp3</Metadata>
+    <Metadata name="srclinkFile">U2tpbGxldCAtIFdoaXNwZXJzIEluIFRoZSBEYXJrIChPZmZpY2lhbCBWaWRlbyk=.mp3</Metadata>
+    <Metadata name="NoText">1</Metadata>
+    <Metadata name="dc.Title">Whispers in the dark</Metadata>
+    <Metadata name="Title">Skillet - Whispers In The Dark (Official Video)</Metadata>
+    <Metadata name="Identifier">HASH018d8345c31c73e937896d78</Metadata>
+    <Metadata name="lastmodified">1777389287</Metadata>
+    <Metadata name="lastmodifieddate">20260428</Metadata>
+    <Metadata name="oailastmodified">1777395246</Metadata>
+    <Metadata name="oailastmodifieddate">20260428</Metadata>
+    <Metadata name="assocfilepath">HASH018d.dir</Metadata>
+    <Metadata name="gsdlassocfile">U2tpbGxldCAtIFdoaXNwZXJzIEluIFRoZSBEYXJrIChPZmZpY2lhbCBWaWRlbyk=.mp3:audio/mp3:</Metadata>
+  </Description>
+  <Content>This document has no text.</Content>
+</Section>
+</Archive>
